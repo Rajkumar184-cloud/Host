@@ -1,0 +1,17 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-MEDIA-SEQUENCE:723
+#EXT-X-ALLOW-CACHE:YES
+#EXT-X-TARGETDURATION:8
+#EXTINF:8.000000,
+https://allinonereborn.xyz/mix.m3u8/live2.php?file=aHR0cDovLzE4NS4yNDMuMTU0LjI2OjgwL2hscy81NjEzOWU3YTUxMjIyNzFlNmM4Mjk5OWNkMjVmNjU0My8yNzczOTBfNzIzLnRz
+#EXTINF:4.000000,
+https://allinonereborn.xyz/mix.m3u8/live2.php?file=aHR0cDovLzE4NS4yNDMuMTU0LjI2OjgwL2hscy82NWYxZTVjNmI3NDkyYmQyYzlmYzU0NmQ1ZGNmMDY5Zi8yNzczOTBfNzI0LnRz
+#EXTINF:8.000000,
+https://allinonereborn.xyz/mix.m3u8/live2.php?file=aHR0cDovLzE4NS4yNDMuMTU0LjI2OjgwL2hscy9hMjc3MzRhOTM0Mjc0MmE0NzQxZDZkZmRmMmE0ODllMC8yNzczOTBfNzI1LnRz
+#EXTINF:4.000000,
+https://allinonereborn.xyz/mix.m3u8/live2.php?file=aHR0cDovLzE4NS4yNDMuMTU0LjI2OjgwL2hscy9hZDJjM2ZlMDA4N2U1NzNjMmFlYmFmM2ZiNDA2YmUxNS8yNzczOTBfNzI2LnRz
+#EXTINF:8.000000,
+https://allinonereborn.xyz/mix.m3u8/live2.php?file=aHR0cDovLzE4NS4yNDMuMTU0LjI2OjgwL2hscy9iMWVkNGZiMDk0YzY2NjJlYjMxOTk3MjMwYzIwMjg4OC8yNzczOTBfNzI3LnRz
+#EXTINF:4.000000,
+https://allinonereborn.xyz/mix.m3u8/live2.php?file=aHR0cDovLzE4NS4yNDMuMTU0LjI2OjgwL2hscy8xNGY5YzY1NTkwYThiMDFlZDAzNTY3NWUyNTlkMzNmZC8yNzczOTBfNzI4LnRz
